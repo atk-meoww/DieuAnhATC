@@ -1,0 +1,37 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  DieuAnh ATC - Main Configuration
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+prefix: '&#d946ef;DieuAnh ATC'
+
+# ─── Alert Settings ───────────────────────────────
+alerts:
+  enabled: true
+  verbose: false
+  min-vl-chat: 20
+  min-vl-actionbar: 5
+  min-vl-discord: 40
+  min-vl-console: 10
+  format: '%prefix% &8» &f%player% &7failed &f%check% &8(x&f%vl%&8)'
+  verbose-format: '%prefix% &8» &f%player% &7failed &f%check% &8(x&f%vl%&8) &7%debug%'
+  actionbar-format: 'ATC &8» &f%player% &8» &f%check% &8» &fVL %vl%'
+
+# ─── Punishment Settings ──────────────────────────
+punishments:
+  enabled: true
+  broadcast: true
+
+# ─── Performance Settings ─────────────────────────
+performance:
+  max-checks-per-tick: 50
+  async-database: true
+  async-discord: true
+
+# ─── False Positive Mitigation ────────────────────
+false-positive:
+  teleport-grace-ticks: 20
+  respawn-grace-ticks: 40
+  world-change-grace-ticks: 60
+  tps-threshold: 18.0
+  ping-compensation: true
+  tps-compensation: true

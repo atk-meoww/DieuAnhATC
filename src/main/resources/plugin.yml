@@ -1,0 +1,36 @@
+name: DieuAnhATC
+version: '1.0.0'
+main: me.dieuanh.atc.DieuAnhATC
+api-version: '1.21'
+folia-supported: true
+depend:
+  - packetevents
+description: Premium AntiCheat by DieuAnh
+authors:
+  - DieuAnh
+commands:
+  atc:
+    description: DieuAnh ATC main command
+    usage: /atc <subcommand>
+    aliases:
+      - dac
+      - dieuanhatc
+permissions:
+  atc.admin:
+    description: Full access to DieuAnh ATC
+    default: op
+  atc.alerts:
+    description: Receive anticheat alerts
+    default: op
+  atc.debug:
+    description: Access debug mode
+    default: op
+  atc.reload:
+    description: Reload configuration
+    default: op
+  atc.bypass:
+    description: Bypass all checks
+    default: false
+
+
+# bug cái đĩ mẹ nó

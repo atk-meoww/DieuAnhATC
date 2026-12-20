@@ -1,0 +1,45 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  DieuAnh ATC - Messages
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+prefix: '&#d946ef;DieuAnh ATC'
+
+kick-screen:
+  - '&d&lDieuAnh ATC'
+  - ''
+  - '&fSuspicious Activity Detected'
+  - '&8━━━━━━━━━━━━━━━━'
+  - '&7Check: &f%check%'
+  - '&7VL: &f%vl%'
+  - '&8━━━━━━━━━━━━━━━━'
+  - '&7Appeal: &ddiscord.gg/dieuanh'
+
+ban-screen:
+  - '&4&lDieuAnh ATC'
+  - ''
+  - '&cAccess Denied'
+  - '&8━━━━━━━━━━━━━━━━'
+  - '&7Check: &f%check%'
+  - '&7Case ID: &f%case_id%'
+  - '&8━━━━━━━━━━━━━━━━'
+  - '&7Appeal: &ddiscord.gg/dieuanh'
+
+console-alert:
+  - '━━━━━━━━━━━━━━━━━━━━━━━━━━'
+  - 'DIEUANH ATC ALERT'
+  - 'ID %case_id%'
+  - 'OFFENDER %player%'
+  - 'ACTION %action%'
+  - 'CHECK %check%'
+  - 'VL %vl%'
+  - 'STAFF %staff%'
+  - '━━━━━━━━━━━━━━━━━━━━━━━━━━'
+
+no-permission: '%prefix% &cYou do not have permission.'
+reload-success: '%prefix% &aConfiguration reloaded successfully.'
+reload-failed: '%prefix% &cReload failed for &f%file%&c: &f%error% &c— keeping previous config.'
+player-not-found: '%prefix% &cPlayer not found.'
+alerts-enabled: '%prefix% &aAlerts enabled.'
+alerts-disabled: '%prefix% &cAlerts disabled.'
+debug-enabled: '%prefix% &aDebug mode enabled for &f%player%&a.'
+debug-disabled: '%prefix% &cDebug mode disabled for &f%player%&c.'

@@ -1,0 +1,20 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  DieuAnh ATC - Discord Integration
+#  Bug Cái Con Cak Bug Tạo Chặt Claue
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+enabled: false
+webhook-url: 'https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN'
+username: 'DieuAnh ATC'
+avatar-url: ''
+
+rate-limit:
+  max-per-minute: 30
+  cooldown-seconds: 2
+
+embed:
+  title: '🚨 DieuAnh ATC Alert'
+  color-low: 5763719        # green
+  color-medium: 16776960     # yellow
+  color-high: 15548997       # red
+  footer: 'Powered by DieuAnh ATC'

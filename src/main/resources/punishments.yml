@@ -1,0 +1,19 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  DieuAnh ATC - Punishments
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+default:
+  actions:
+    80:
+      type: KICK
+    150:
+      type: BAN
+      duration: 30d
+
+overrides:
+  freecam:
+    actions: {}
+  esp:
+    actions:
+      120:
+        type: KICK

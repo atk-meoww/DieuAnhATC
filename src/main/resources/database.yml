@@ -1,0 +1,13 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#  DieuAnh ATC - Database Configuration
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+type: sqlite
+
+sqlite:
+  file: plugins/DieuAnhATC/data.db
+
+cleanup:
+  enabled: true
+  max-age-days: 30
+  interval-hours: 24

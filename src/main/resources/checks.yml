@@ -1,0 +1,159 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# DieuAnh ATC - Check Configuration
+# Premium AntiCheat for Folia 1.21.1
+# 101 checks across 5 categories
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+risk-analyzer:
+  warmup-samples: 150
+  warmup-seconds: 30
+
+# ━━━━━━━━━━ COMBAT ━━━━━━━━━━
+combat:
+  killaura:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    f: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    g: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    h: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  reach:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  autoclicker:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    f: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  aimassist:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 6, buffer-decay: 0.5 }
+  velocity:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  criticals:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  autototem:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+  autocrystal:
+    a: { enabled: true, max-vl: 100, punish-vl: 70, decay-rate: 1.0, decay-interval: 600, buffer-size: 4, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 70, decay-rate: 1.0, decay-interval: 600, buffer-size: 4, buffer-decay: 0.5 }
+
+# ━━━━━━━━━━ MOVEMENT ━━━━━━━━━━
+movement:
+  speed:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    f: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  fly:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    f: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  longjump:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  highjump:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  step:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  noslow:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  jesus:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  spider:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  glide:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  elytrafly:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  timer:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  nofall:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+
+# ━━━━━━━━━━ WORLD ━━━━━━━━━━
+world:
+  scaffold:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    f: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    g: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    h: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  fastplace:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  fastbreak:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  nuker:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+
+# ━━━━━━━━━━ PLAYER ━━━━━━━━━━
+player:
+  inventorymove:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  autoarmor:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  autoeat:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  autofish:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+  eagle:
+    a: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+
+# ━━━━━━━━━━ PACKET ━━━━━━━━━━
+packet:
+  badpackets:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    b: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    c: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    d: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    e: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    f: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    g: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    h: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    i: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    j: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    k: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    l: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    m: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    n: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    o: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    p: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    q: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    r: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    s: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    t: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    u: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    v: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    w: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    x: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+    y: { enabled: true, max-vl: 100, punish-vl: 80, decay-rate: 1.0, decay-interval: 600, buffer-size: 5, buffer-decay: 0.5 }
+    z: { enabled: true, max-vl: 100, punish-vl: 50, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+  blink:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+  packetfly:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+  pingspoof:
+    a: { enabled: true, max-vl: 100, punish-vl: 60, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
+  disabler:
+    a: { enabled: true, max-vl: 100, punish-vl: 50, decay-rate: 1.0, decay-interval: 600, buffer-size: 3, buffer-decay: 0.5 }
